@@ -1,0 +1,67 @@
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #fff5e6;
+    color: #5d4037;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 3rem;
+    margin-bottom: 40px;
+    color: #d35400;
+    text-shadow: 2px 2px #f9e79f;
+}
+
+#soundboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.sound-btn {
+    padding: 25px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 15px;
+    background-color: #f5b041;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s, box-shadow 0.3s;
+    box-shadow: 0 6px #d35400;
+    position: relative;
+    top: 0;
+}
+
+.sound-btn:hover {
+    background-color: #f8c471;
+}
+
+.sound-btn:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px #d35400;
+}
+
+@media (max-width: 400px) {
+    h1 {
+        font-size: 2rem;
+    }
+    #soundboard {
+        grid-template-columns: 1fr 1fr;
+    }
+    .sound-btn {
+        padding: 20px;
+        font-size: 1em;
+    }
+}
+
